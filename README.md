@@ -14,3 +14,25 @@
 
 ![Express](https://img.shields.io/badge/Express-black?style=for-the-badge&logo=express)
 ![Tailwind](https://img.shields.io/badge/TailwindCSS-cyan?style=for-the-badge&logo=tailwind-css)
+
+
+## 📊 GitHub Stats
+
+![Stats](https://github-readme-stats.vercel.app/api?username=KARUPPASAMY-M&show_icons=true&theme=radical)
+
+
+![Streak](https://streak-stats.demolab.com?user=KARUPPASAMY-M&theme=radical)
+
+
+
+## 🚀 Projects
+
+🔹 AI Chat App  
+🔹 Video Streaming App  
+🔹 Todo App (DSA)
+
+
+## 📫 Contact Me
+
+- Email: mkaruppas477@gmail.com
+- LinkedIn: https://www.linkedin.com/in/karuppasamy-m-2617242b1/
